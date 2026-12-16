@@ -95,7 +95,7 @@ The Dice and recall gains are the substantive ones; the precision difference (+0
 
 </div>
 
-<sub>Figures from Hsu & Yu, <i>Diagnostics</i> 2026, reproduced under the article's open-access license. Funded by NSTC-114-2221-E-030-007 and NSTC-115-2221-E-030-017.</sub>
+<sub>Figures from Hsu & Yu, <i>Diagnostics</i> 2026, reproduced under the article's open-access license.</sub>
 
 ### Cite
 
