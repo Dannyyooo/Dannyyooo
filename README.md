@@ -6,6 +6,17 @@ AI Engineer · Medical Image Analysis · Machine Learning
 
 **M.S. in Computer Science, Fu Jen Catholic University, Taiwan**
 
+```python
+class PeiYuYu:
+    degree = "M.S. Computer Science, Fu Jen Catholic University"
+    research = ["medical image segmentation", "multimodal learning", "survival prediction"]
+    stack = ["Python", "PyTorch", "AWS"]
+    paper = "Diagnostics 2026, 16(19), 3210"  # second author, sole Software contributor
+
+    def current_status(self):
+        return "military service in Taiwan (Dec 2026 - Apr 2027), then open to AI Engineer roles"
+```
+
 [![Paper](https://img.shields.io/badge/Paper-Diagnostics_2026-0b6e99?style=for-the-badge)](https://www.mdpi.com/2075-4418/16/19/3210)
 [![DOI](https://img.shields.io/badge/DOI-10.3390%2Fdiagnostics16193210-14b8a6?style=for-the-badge)](https://doi.org/10.3390/diagnostics16193210)
 [![AWS](https://img.shields.io/badge/AWS_MLA--C01-Certified-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/)
