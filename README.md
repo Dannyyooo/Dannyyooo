@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b6e99,100:14b8a6&height=180&section=header&text=Pei-Yu%20Yu&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Medical%20Image%20Analysis%20%C2%B7%20Machine%20Learning&descAlignY=58&descSize=17" width="100%" />
+# Pei-Yu Yu
+
+AI Engineer · Medical Image Analysis · Machine Learning
 
 **M.S. in Computer Science, Fu Jen Catholic University, Taiwan**
 
-[![Paper](https://img.shields.io/badge/📄_Paper-Diagnostics_2026-0b6e99?style=for-the-badge)](https://www.mdpi.com/2075-4418/16/19/3210)
+[![Paper](https://img.shields.io/badge/Paper-Diagnostics_2026-0b6e99?style=for-the-badge)](https://www.mdpi.com/2075-4418/16/19/3210)
 [![DOI](https://img.shields.io/badge/DOI-10.3390%2Fdiagnostics16193210-14b8a6?style=for-the-badge)](https://doi.org/10.3390/diagnostics16193210)
 [![AWS](https://img.shields.io/badge/AWS_MLA--C01-Certified-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/)
 
@@ -12,7 +14,7 @@
 
 ---
 
-## 📄 Featured Publication
+## Featured Publication
 
 <div align="center">
 
@@ -22,7 +24,7 @@ Jia-Lien Hsu & **Pei-Yu Yu** · *Diagnostics* 2026, *16*(19), 3210 · Published 
 
 Department of Computer Science and Information Engineering, Fu Jen Catholic University, New Taipei City, Taiwan
 
-[📖 Full Text on MDPI](https://www.mdpi.com/2075-4418/16/19/3210) &nbsp;·&nbsp; [🔗 DOI: 10.3390/diagnostics16193210](https://doi.org/10.3390/diagnostics16193210)
+[Full Text on MDPI](https://www.mdpi.com/2075-4418/16/19/3210) &nbsp;·&nbsp; [DOI: 10.3390/diagnostics16193210](https://doi.org/10.3390/diagnostics16193210)
 
 </div>
 
@@ -95,7 +97,7 @@ The Dice and recall gains are the substantive ones; the precision difference (+0
 
 </div>
 
-<sub>Figures from Hsu & Yu, <i>Diagnostics</i> 2026, reproduced under the article's open-access license.</sub>
+<sub>Figures from Hsu & Yu, <i>Diagnostics</i> 2026, reproduced under the article's open-access license. Funded by NSTC-114-2221-E-030-007 and NSTC-115-2221-E-030-017.</sub>
 
 ### Cite
 
@@ -114,15 +116,15 @@ The Dice and recall gains are the substantive ones; the precision difference (+0
 
 ---
 
-## 👋 About Me
+## About Me
 
-- 🎓 **M.S.** Computer Science, Fu Jen Catholic University (2026) · **B.S.** Chung Hua University (2024)
-- 🏅 AWS Certified Machine Learning Engineer – Associate (**MLA-C01**)
-- 🏦 Deloitte Taiwan, FY27 Intern — Forensic & Financial Crime (AML anomaly detection research)
-- 🤖 Built a personal Telegram assistant bot (Python + Gemini API, multi-turn memory, image analysis)
-- 🧠 Interests: medical image segmentation · multimodal learning · survival prediction · explainable AI
+- **M.S.** Computer Science, Fu Jen Catholic University (2026) · **B.S.** Chung Hua University (2024)
+- AWS Certified Machine Learning Engineer – Associate (**MLA-C01**)
+- Deloitte Taiwan, FY27 Intern — Forensic & Financial Crime (AML anomaly detection research)
+- Built a personal Telegram assistant bot (Python + Gemini API, multi-turn memory, image analysis)
+- Interests: medical image segmentation · multimodal learning · survival prediction · explainable AI
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -136,7 +138,7 @@ The Dice and recall gains are the substantive ones; the precision difference (+0
 
 </div>
 
-## 🚀 Projects
+## Projects
 
 | Project | Description |
 |---|---|
@@ -148,6 +150,5 @@ The Dice and recall gains are the substantive ones; the precision difference (+0
 
 *Currently completing military service in Taiwan (Dec 2026 – Apr 2027) · Open to AI Engineer roles afterwards*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14b8a6,100:0b6e99&height=90&section=footer" width="100%" />
 
 </div>
