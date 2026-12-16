@@ -44,6 +44,29 @@ flowchart LR
 
 > Exploratory study on a single cohort without external validation; not intended for clinical use.
 
+
+<div align="center">
+
+<img src="https://mdpi-res.com/d_attachment/diagnostics/diagnostics-16-03210/article_deploy/html/images/diagnostics-16-03210-g001.png" width="92%" alt="Stage one: CSFINet segmentation input and output" />
+
+<sub><b>Figure 1.</b> Stage one — CSFINet brain tumor segmentation: multimodal MRI in, whole-tumor mask out.</sub>
+
+<img src="https://mdpi-res.com/d_attachment/diagnostics/diagnostics-16-03210/article_deploy/html/images/diagnostics-16-03210-g002.png" width="92%" alt="Stage two: survival prediction input and output" />
+
+<sub><b>Figure 2.</b> Stage two — survival-day prediction from the tumor mask and clinical features.</sub>
+
+<img src="https://mdpi-res.com/d_attachment/diagnostics/diagnostics-16-03210/article_deploy/html/images/diagnostics-16-03210-g013.png" width="62%" alt="Segmentation comparison, ground truth vs CSFINet prediction" />
+
+<sub><b>Figure 13.</b> Segmentation comparison (BraTS20_199, slice 98): ground truth (left, red) vs. CSFINet prediction (right, green).</sub>
+
+<img src="https://mdpi-res.com/d_attachment/diagnostics/diagnostics-16-03210/article_deploy/html/images/diagnostics-16-03210-g014.png" width="62%" alt="Gradient SHAP explainability analysis" />
+
+<sub><b>Figure 14.</b> Gradient SHAP attribution for the same slice — where the model looks when it predicts tumor.</sub>
+
+</div>
+
+<sub>Figures from Hsu & Yu, <i>Diagnostics</i> 2026, reproduced under the article's open-access license.</sub>
+
 ---
 
 ## 👋 About Me
