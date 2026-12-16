@@ -18,7 +18,7 @@
 
 ### CSFINet-Based Multimodal MRI Image Segmentation and Survival Prediction
 
-**Jia-Lien Hsu & Pei-Yu Yu** · *Diagnostics* 2026, *16*(19), 3210 · Published 2 October 2026 · 45 pages
+Jia-Lien Hsu & **Pei-Yu Yu** · *Diagnostics* 2026, *16*(19), 3210 · Published 2 October 2026 · 45 pages
 
 Department of Computer Science and Information Engineering, Fu Jen Catholic University, New Taipei City, Taiwan
 
@@ -57,6 +57,10 @@ Department of Computer Science and Information Engineering, Fu Jen Catholic Univ
 | Survival | Image + Resection / + Both | No further improvement over image + age |
 
 The Dice and recall gains are the substantive ones; the precision difference (+0.0063, 95% CI −0.0601 to 0.1086) is not distinguishable from zero. An MAE of ~252 days is roughly 57% of the reported median survival of glioblastoma — a research result, not a clinical tool.
+
+### My Role in This Paper — Pei-Yu Yu
+
+I am the second author of this paper. As the sole **Software** contributor, I implemented the full pipeline myself: the CSFINet segmentation training and inference code, the four survival-prediction model configurations (image-only, image + age, image + resection, image + both), the Gradient SHAP interpretability analysis, and the web prototype interface. I also shared **Conceptualization** and **Methodology** with my advisor, and co-wrote the **original draft** of the manuscript.
 
 ### Author Contributions
 
