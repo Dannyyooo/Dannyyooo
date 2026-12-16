@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://thumb.wikimedia.org/wikipedia/zh/thumb/0/07/Fu_Jen_Catholic_University_Seal_%28Since_1971%29.svg/250px-Fu_Jen_Catholic_University_Seal_%28Since_1971%29.svg.png" width="110" alt="Fu Jen Catholic University seal" />
-
 # Pei-Yu Yu
 
 AI Engineer · Medical Image Analysis · Machine Learning
