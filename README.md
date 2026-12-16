@@ -20,7 +20,7 @@
 
 **Jia-Lien Hsu & Pei-Yu Yu** · *Diagnostics* 2026, *16*(19), 3210
 
-[📖 Read the Paper](https://www.mdpi.com/2075-4418/16/19/3210) &nbsp;·&nbsp; [💻 View the Code](https://github.com/Dannyyooo/CSFINet)
+[📖 Read the Paper](https://www.mdpi.com/2075-4418/16/19/3210)
 
 </div>
 
@@ -95,7 +95,6 @@ flowchart LR
 
 | Project | Description |
 |---|---|
-| [**CSFINet**](https://github.com/Dannyyooo/CSFINet) | Official code for the *Diagnostics* 2026 paper — multimodal MRI segmentation + survival prediction |
 | [**gold**](https://github.com/Dannyyooo/gold) | Gold price tracker web page |
 
 ---
