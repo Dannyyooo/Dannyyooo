@@ -13,17 +13,6 @@ AI Engineer · Medical Image Analysis · Machine Learning
 
 </div>
 
-```python
-class PeiYuYu:
-    degree = "M.S. Computer Science, Fu Jen Catholic University"
-    research = ["medical image segmentation", "multimodal learning", "survival prediction"]
-    stack = ["Python", "PyTorch", "AWS"]
-    paper = "Diagnostics 2026, 16(19), 3210"  # second author, sole Software contributor
-
-    def current_status(self):
-        return "military service in Taiwan (Dec 2026 - Apr 2027), then open to AI Engineer roles"
-```
-
 ---
 
 ## Featured Publication
