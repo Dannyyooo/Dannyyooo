@@ -26,14 +26,6 @@
 
 A two-stage framework for brain tumor analysis on the **BraTS 2020** dataset:
 
-```mermaid
-flowchart LR
-    A["Multimodal MRI<br/>T1 · T1ce · T2 · FLAIR"] --> B["Stage 1<br/><b>CSFINet</b><br/>Segmentation"]
-    B --> C["Whole-Tumor<br/>Mask"]
-    C --> D["Stage 2<br/><b>3D CNN + MLP</b><br/>Clinical Fusion"]
-    E["Clinical Data<br/>Age · Resection"] --> D
-    D --> F["Survival<br/>Prediction"]
-```
 
 | | Result |
 |---|---|
