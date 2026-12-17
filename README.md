@@ -95,6 +95,18 @@ The Dice and recall gains are the substantive ones; the precision difference (+0
 
 <sub><b>Figure 7.</b> Four survival-prediction configurations: (a) image only, (b) image + age, (c) image + resection status, (d) image + age + resection status. 3D-CNN imaging features fuse with clinical MLP features before the prediction head.</sub>
 
+<img src="https://mdpi-res.com/d_attachment/diagnostics/diagnostics-16-03210/article_deploy/html/images/diagnostics-16-03210-g008.png" width="92%" alt="Absolute error distribution" />
+
+<sub><b>Figure 8.</b> Distribution of absolute error in days for the image + age model over 47 test patients, stratified by resection status. 26 patients (55.3%) within 180 days; 35 (74.5%) within 360 days.</sub>
+
+<img src="https://mdpi-res.com/d_attachment/diagnostics/diagnostics-16-03210/article_deploy/html/images/diagnostics-16-03210-g009.png" width="92%" alt="Residual distribution" />
+
+<sub><b>Figure 9.</b> Prediction residuals of the image + age model over 47 test patients: 23 underestimated, 24 overestimated, with larger magnitudes on the underestimation side.</sub>
+
+<img src="https://mdpi-res.com/d_attachment/diagnostics/diagnostics-16-03210/article_deploy/html/images/diagnostics-16-03210-g012.png" width="92%" alt="Slice-level Dice BraTS20_199" />
+
+<sub><b>Figure 12.</b> Slice-level tumor pixel distribution and Dice variation for BraTS20_199 (patient whole-tumor Dice 0.909); predicted and ground-truth pixel counts track closely across the tumor range.</sub>
+
 <img src="https://mdpi-res.com/d_attachment/diagnostics/diagnostics-16-03210/article_deploy/html/images/diagnostics-16-03210-g013.png" width="62%" alt="Segmentation comparison, ground truth vs CSFINet prediction" />
 
 <sub><b>Figure 13.</b> Segmentation comparison for slice 98 of BraTS20_199: ground-truth whole-tumor contour (left, red) vs. CSFINet prediction (right, green).</sub>

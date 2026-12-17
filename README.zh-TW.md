@@ -94,6 +94,18 @@ Dice 與 recall 的提升是實質的；precision 差異（+0.0063，95% CI −0
 
 <sub><b>Figure 7.</b> 四種生存預測配置：(a) 僅影像、(b) 影像＋年齡、(c) 影像＋切除程度、(d) 影像＋年齡＋切除程度。3D-CNN 影像特徵與臨床 MLP 特徵融合後送入預測頭。</sub>
 
+<img src="https://mdpi-res.com/d_attachment/diagnostics/diagnostics-16-03210/article_deploy/html/images/diagnostics-16-03210-g008.png" width="92%" alt="絕對誤差分布" />
+
+<sub><b>Figure 8.</b> 影像＋年齡模型在 47 位測試病患的絕對誤差天數分布，依切除程度分層。26 位（55.3%）誤差在 180 天內；35 位（74.5%）在 360 天內。</sub>
+
+<img src="https://mdpi-res.com/d_attachment/diagnostics/diagnostics-16-03210/article_deploy/html/images/diagnostics-16-03210-g009.png" width="92%" alt="殘差分布" />
+
+<sub><b>Figure 9.</b> 影像＋年齡模型在 47 位測試病患的預測殘差：23 位低估、24 位高估，低估側幅度較大。</sub>
+
+<img src="https://mdpi-res.com/d_attachment/diagnostics/diagnostics-16-03210/article_deploy/html/images/diagnostics-16-03210-g012.png" width="92%" alt="BraTS20_199 切片 Dice" />
+
+<sub><b>Figure 12.</b> BraTS20_199 各切片腫瘤像素分布與 Dice 變化（病患全腫瘤 Dice 0.909）；預測與真實像素數在腫瘤範圍內高度吻合。</sub>
+
 <img src="https://mdpi-res.com/d_attachment/diagnostics/diagnostics-16-03210/article_deploy/html/images/diagnostics-16-03210-g013.png" width="62%" alt="分割比較，真實標註與 CSFINet 預測" />
 
 <sub><b>Figure 13.</b> BraTS20_199 第 98 張切片的分割比較：真實全腫瘤輪廓（左，紅色）與 CSFINet 預測（右，綠色）。</sub>
