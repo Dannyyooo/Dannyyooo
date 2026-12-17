@@ -148,10 +148,3 @@ Dice 與 recall 的提升是實質的；precision 差異（+0.0063，95% CI −0
 |---|---|
 | [**gold**](https://github.com/Dannyyu511/gold) | 黃金價格追蹤網頁 |
 
----
-
-<div align="center">
-
-*目前於台灣服兵役中（2026 年 12 月 – 2027 年 4 月）· 退伍後尋找 AI 工程師職位*
-
-</div>
