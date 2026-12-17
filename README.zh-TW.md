@@ -137,7 +137,7 @@ Dice 與 recall 的提升是實質的；precision 差異（+0.0063，95% CI −0
 
 ## 關於我
 
-- **碩士** 輔仁大學資訊工程學系（2026）· **學士** 中華大學資訊工程學系（2024）
+- **碩士** 輔仁大學資訊工程學系（2024/9 – 2026/7）· **學士** 中華大學資訊工程學系（2020/9 – 2024/6）
 - 碩士論文：[基於 CSFINet 多模態 MRI 影像分割與生存預測](https://hdl.handle.net/11296/j2b83g)（臺灣博碩士論文知識加值系統）
 - AWS Certified Machine Learning Engineer – Associate（**MLA-C01**）
 - 勤業眾信 Deloitte Taiwan，FY27 Intern — Forensic & Financial Crime（AML 異常偵測研究）
