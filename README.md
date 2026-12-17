@@ -9,6 +9,7 @@ AI Engineer · Medical Image Analysis · Machine Learning
 
 [![Paper](https://img.shields.io/badge/Paper-Diagnostics_2026-0b6e99?style=for-the-badge)](https://www.mdpi.com/2075-4418/16/19/3210)
 [![DOI](https://img.shields.io/badge/DOI-10.3390%2Fdiagnostics16193210-14b8a6?style=for-the-badge)](https://doi.org/10.3390/diagnostics16193210)
+[![Thesis](https://img.shields.io/badge/Thesis-NDLTD-2e7d32?style=for-the-badge)](https://hdl.handle.net/11296/j2b83g)
 [![AWS](https://img.shields.io/badge/AWS_MLA--C01-Certified-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://github.com/Dannyyu511/Dannyyu511/blob/main/AWS%20Certified%20Machine%20Learning%20Engineer%20-%20Associate%20certificate.pdf)
 
 </div>
@@ -120,6 +121,7 @@ The Dice and recall gains are the substantive ones; the precision difference (+0
 ## About Me
 
 - **M.S.** Computer Science, Fu Jen Catholic University (2026) · **B.S.** Chung Hua University (2024)
+- Master's thesis: [基於 CSFINet 多模態 MRI 影像分割與生存預測](https://hdl.handle.net/11296/j2b83g) (National Digital Library of Theses and Dissertations in Taiwan)
 - AWS Certified Machine Learning Engineer – Associate (**MLA-C01**)
 - Deloitte Taiwan, FY27 Intern — Forensic & Financial Crime (AML anomaly detection research)
 - Built a personal Telegram assistant bot (Python + Gemini API, multi-turn memory, image analysis)
