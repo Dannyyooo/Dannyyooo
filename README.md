@@ -7,10 +7,10 @@ AI Engineer · Medical Image Analysis · Machine Learning
 **M.S. in Computer Science, Fu Jen Catholic University, Taiwan**
 
 
-[![Paper](https://img.shields.io/badge/Paper-Diagnostics_2026-0b6e99?style=for-the-badge)](https://www.mdpi.com/2075-4418/16/19/3210)
-[![DOI](https://img.shields.io/badge/DOI-10.3390%2Fdiagnostics16193210-14b8a6?style=for-the-badge)](https://doi.org/10.3390/diagnostics16193210)
-[![Thesis](https://img.shields.io/badge/Thesis-NDLTD-2e7d32?style=for-the-badge)](https://hdl.handle.net/11296/j2b83g)
-[![AWS](https://img.shields.io/badge/AWS_MLA--C01-Certified-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://github.com/Dannyyu511/Dannyyu511/blob/main/AWS%20Certified%20Machine%20Learning%20Engineer%20-%20Associate%20certificate.pdf)
+[![Paper](https://img.shields.io/badge/Paper-Diagnostics_2026-0b6e99?style=flat-square)](https://www.mdpi.com/2075-4418/16/19/3210)
+[![DOI](https://img.shields.io/badge/DOI-10.3390%2Fdiagnostics16193210-14b8a6?style=flat-square)](https://doi.org/10.3390/diagnostics16193210)
+[![Thesis](https://img.shields.io/badge/Thesis-NDLTD-2e7d32?style=flat-square)](https://hdl.handle.net/11296/j2b83g)
+[![AWS](https://img.shields.io/badge/AWS_MLA--C01-Certified-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](https://github.com/Dannyyu511/Dannyyu511/blob/main/AWS%20Certified%20Machine%20Learning%20Engineer%20-%20Associate%20certificate.pdf)
 
 </div>
 
