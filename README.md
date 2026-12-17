@@ -138,7 +138,7 @@ The Dice and recall gains are the substantive ones; the precision difference (+0
 
 ## About Me
 
-- **M.S.** Computer Science, Fu Jen Catholic University (2026) · **B.S.** Chung Hua University (2024)
+- **M.S.** Computer Science, Fu Jen Catholic University (2026) · **B.S.** Computer Science, Chung Hua University (2024)
 - Master's thesis: [基於 CSFINet 多模態 MRI 影像分割與生存預測](https://hdl.handle.net/11296/j2b83g) (National Digital Library of Theses and Dissertations in Taiwan)
 - AWS Certified Machine Learning Engineer – Associate (**MLA-C01**)
 - Deloitte Taiwan, FY27 Intern — Forensic & Financial Crime (AML anomaly detection research)
