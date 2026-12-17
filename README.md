@@ -9,7 +9,7 @@ AI Engineer · Medical Image Analysis · Machine Learning
 
 [![Paper](https://img.shields.io/badge/Paper-Diagnostics_2026-0b6e99?style=for-the-badge)](https://www.mdpi.com/2075-4418/16/19/3210)
 [![DOI](https://img.shields.io/badge/DOI-10.3390%2Fdiagnostics16193210-14b8a6?style=for-the-badge)](https://doi.org/10.3390/diagnostics16193210)
-[![AWS](https://img.shields.io/badge/AWS_MLA--C01-Certified-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/)
+[![AWS](https://img.shields.io/badge/AWS_MLA--C01-Certified-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://github.com/Dannyyu511/Dannyyu511/blob/main/AWS%20Certified%20Machine%20Learning%20Engineer%20-%20Associate%20certificate.pdf)
 
 </div>
 
@@ -143,7 +143,7 @@ The Dice and recall gains are the substantive ones; the precision difference (+0
 
 | Project | Description |
 |---|---|
-| [**gold**](https://github.com/Dannyyooo/gold) | Gold price tracker web page |
+| [**gold**](https://github.com/Dannyyu511/gold) | Gold price tracker web page |
 
 ---
 
