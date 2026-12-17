@@ -158,9 +158,3 @@ Dice 與 recall 的提升是實質的；precision 差異（+0.0063，95% CI −0
 
 </div>
 
-## 專案
-
-| 專案 | 說明 |
-|---|---|
-| [**gold**](https://github.com/Dannyyu511/gold) | 黃金價格追蹤網頁 |
-

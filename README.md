@@ -159,9 +159,3 @@ The Dice and recall gains are the substantive ones; the precision difference (+0
 
 </div>
 
-## Projects
-
-| Project | Description |
-|---|---|
-| [**gold**](https://github.com/Dannyyu511/gold) | Gold price tracker web page |
-
