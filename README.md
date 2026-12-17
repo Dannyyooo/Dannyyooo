@@ -91,6 +91,10 @@ The Dice and recall gains are the substantive ones; the precision difference (+0
 
 <sub><b>Figure 3.</b> Network architecture of CSFINet: convolutional encoder, Patch-wise Interaction Unit (PIU), fusion modules, and Feature-wise Interaction Units (FIU).</sub>
 
+<img src="https://mdpi-res.com/d_attachment/diagnostics/diagnostics-16-03210/article_deploy/html/images/diagnostics-16-03210-g007.png" width="92%" alt="Four survival prediction configurations" />
+
+<sub><b>Figure 7.</b> Four survival-prediction configurations: (a) image only, (b) image + age, (c) image + resection status, (d) image + age + resection status. 3D-CNN imaging features fuse with clinical MLP features before the prediction head.</sub>
+
 <img src="https://mdpi-res.com/d_attachment/diagnostics/diagnostics-16-03210/article_deploy/html/images/diagnostics-16-03210-g013.png" width="62%" alt="Segmentation comparison, ground truth vs CSFINet prediction" />
 
 <sub><b>Figure 13.</b> Segmentation comparison for slice 98 of BraTS20_199: ground-truth whole-tumor contour (left, red) vs. CSFINet prediction (right, green).</sub>

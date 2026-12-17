@@ -90,6 +90,10 @@ Dice 與 recall 的提升是實質的；precision 差異（+0.0063，95% CI −0
 
 <sub><b>Figure 3.</b> CSFINet 網路架構：卷積編碼器、Patch-wise Interaction Unit（PIU）、融合模組與 Feature-wise Interaction Units（FIU）。</sub>
 
+<img src="https://mdpi-res.com/d_attachment/diagnostics/diagnostics-16-03210/article_deploy/html/images/diagnostics-16-03210-g007.png" width="92%" alt="四種生存預測配置" />
+
+<sub><b>Figure 7.</b> 四種生存預測配置：(a) 僅影像、(b) 影像＋年齡、(c) 影像＋切除程度、(d) 影像＋年齡＋切除程度。3D-CNN 影像特徵與臨床 MLP 特徵融合後送入預測頭。</sub>
+
 <img src="https://mdpi-res.com/d_attachment/diagnostics/diagnostics-16-03210/article_deploy/html/images/diagnostics-16-03210-g013.png" width="62%" alt="分割比較，真實標註與 CSFINet 預測" />
 
 <sub><b>Figure 13.</b> BraTS20_199 第 98 張切片的分割比較：真實全腫瘤輪廓（左，紅色）與 CSFINet 預測（右，綠色）。</sub>
