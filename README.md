@@ -149,11 +149,3 @@ The Dice and recall gains are the substantive ones; the precision difference (+0
 |---|---|
 | [**gold**](https://github.com/Dannyyu511/gold) | Gold price tracker web page |
 
----
-
-<div align="center">
-
-*Currently completing military service in Taiwan (Dec 2026 – Apr 2027) · Open to AI Engineer roles afterwards*
-
-
-</div>
